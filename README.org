@@ -1,2 +1,52 @@
-Materials for ECE 311 Digital Signal Processing Lab UIUC FA26
+* Materials for ECE 311 Digital Signal Processing Lab UIUC FA26
 
+
+* Project Structure of uv
+
+#+begin_src text
+.python-version
+       │
+       │  python version
+       ▼
+ Python 3.12
+
+
+pyproject.toml
+       │
+       │  declare the packages directly used in this project ( not transitive dependencies )
+       ▼
+ numpy, scipy, matplotlib, ...
+
+
+uv.lock
+       │
+       │  Which versions are finally resolved accurately?
+       ▼
+ numpy==2.5.2
+ scipy==1.18.1
+ matplotlib==3.11.1
+ ...other dependencies
+
+
+.venv/
+       │
+       │  where packages are installed
+       ▼
+ final executable python environment
+
+
+.venv/
+├── bin/
+│   ├── python
+│   ├── python3
+│   ├── pip
+│   └── ...
+├── lib/
+│   └── python3.12/
+│       └── site-packages/
+│           ├── numpy/
+│           ├── scipy/
+│           ├── matplotlib/
+│           └── ...
+└── pyvenv.cfg
+#+end_src
