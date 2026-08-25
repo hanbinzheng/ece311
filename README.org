@@ -1,5 +1,6 @@
 * Materials for ECE 311 Digital Signal Processing Lab UIUC FA26
 
+course website: https://courses.grainger.illinois.edu/ece311/fa2026/
 
 * Project Structure of uv
 
